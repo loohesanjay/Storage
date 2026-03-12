@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Storage Systems</title>
+    <style>
+        body {
+            background-color: #7FDBFF; /* Aquamarine */
+            font-family: 'Arial', sans-serif;
+            padding: 40px;
+        }
+        .main-container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        .header {
+            background-color: #001F3F; /* Navy */
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .storage-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 30px;
+        }
+        .card {
+            border: 2px solid #001F3F;
+            padding: 20px;
+            border-radius: 10px;
+            background: #fff;
+            transition: 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); background: #f0faff; }
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            background-color: #FF851B; /* Coral */
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-container">
+    <div class="header">
+        <h1>Multi-Format Storage System</h1>
+        <p>Managing JSON, CSV, Pickle, and Text Data</p>
+    </div>
+    <div class="storage-grid">
+        <div class="card">
+            <h3>JSON Database</h3>
+            <p>Structured student records for web applications.</p>
+            <a href="database.json" target="_blank" class="btn">Open JSON</a>
+        </div>
+        <div class="card">
+            <h3>CSV Spreadsheet</h3>
+            <p>Employee data ready for Excel or Google Sheets.</p>
+            <a href="employees.csv" target="_blank" class="btn">Open CSV</a>
+        </div>
+        <div class="card">
+            <h3>Pickle Binary</h3>
+            <p>Serialized Python objects (Note: Not human readable).</p>
+            <a href="inventory.pkl" target="_blank" class="btn">Open PKL</a>
+        </div>
+        <div class="card">
+            <h3>Text Notes</h3>
+            <p>Simple plaintext storage for quick reminders.</p>
+            <a href="notes.txt" target="_blank" class="btn">Open TXT</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
